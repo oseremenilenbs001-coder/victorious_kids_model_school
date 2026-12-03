@@ -141,5 +141,8 @@
     }
   });
 
+  const year = document.getElementById('auth-year');
+  if (year) year.textContent = new Date().getFullYear();
+
   switchMode('signin');
 })();
