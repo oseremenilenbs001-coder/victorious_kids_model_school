@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+<title id="title">VKMS school emblem</title><desc id="desc">Victorious Kids Model School emblem with a book and VKMS initials.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4b1590"/><stop offset="1" stop-color="#26034f"/></linearGradient></defs>
+<circle cx="80" cy="80" r="76" fill="url(#g)"/><circle cx="80" cy="80" r="68" fill="none" stroke="#f4bd45" stroke-width="3"/>
+<path d="M43 42h74v48H43z" rx="7" fill="#fff" opacity=".12"/>
+<path d="M49 43c13-5 23-2 31 5v40c-8-7-18-10-31-5zM111 43c-13-5-23-2-31 5v40c8-7 18-10 31-5z" fill="#fff" stroke="#f4bd45" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M80 48v40" stroke="#f4bd45" stroke-width="2"/>
+<text x="80" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="900" letter-spacing="1" fill="#fff">VKMS</text>
+<path d="M51 132h58" stroke="#f4bd45" stroke-width="3" stroke-linecap="round"/>
+</svg>
