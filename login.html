@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b0874">
+  <meta name="description" content="Sign in to the Victorious Kids Model School website.">
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <title>Sign in | Victorious Kids Model School</title>
+  <link rel="stylesheet" href="auth.css">
+  <script src="auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="welcome-panel">
+      <a class="brand" href="login.html">
+        <img src="logo.svg" alt="VKMS school logo">
+        <span>VICTORIOUS KIDS<small>MODEL SCHOOL</small></span>
+      </a>
+
+      <div class="welcome-content">
+        <span class="kicker">LEARN • PLAY • GROW</span>
+        <h1>Every great journey starts with a <span>first step.</span></h1>
+        <p>Welcome to Victorious Kids Model School — a happy place to discover, learn and build a bright future.</p>
+        <div class="play-scene" aria-hidden="true">
+          <span class="star a">✦</span><span class="star b">★</span><span class="star c">✧</span>
+          <div class="book one"></div><div class="book two"></div><div class="book three">VK</div>
+        </div>
+      </div>
+
+      <div class="school-line">COMMITTED TO EXCELLENCE</div>
+    </section>
+
+    <section class="auth-side">
+      <div class="auth-card">
+        <div class="mobile-brand">
+          <a class="brand" href="login.html">
+            <img src="logo.svg" alt="VKMS school logo">
+            <span>VICTORIOUS KIDS<small>MODEL SCHOOL</small></span>
+          </a>
+        </div>
+
+        <div class="auth-heading">
+          <span class="eyebrow">YOUR SCHOOL SPACE</span>
+          <h2 id="form-title">Welcome back!</h2>
+          <p id="form-description">Sign in to continue to Victorious Kids Model School.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Account options">
+          <button type="button" class="active" data-auth-mode="signin" role="tab" aria-selected="true">Sign in</button>
+          <button type="button" data-auth-mode="signup" role="tab" aria-selected="false">Create account</button>
+        </div>
+
+        <div id="auth-message" class="auth-message" role="status" aria-live="polite"></div>
+
+        <form id="signin-form">
+          <label for="signin-email">Email address
+            <input id="signin-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label for="signin-password">Password
+            <input id="signin-password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          </label>
+          <button class="submit-btn" type="submit">Sign in <span>→</span></button>
+        </form>
+
+        <form id="signup-form" hidden>
+          <label for="signup-name">Your name
+            <input id="signup-name" type="text" autocomplete="name" placeholder="Enter your name" maxlength="70" required>
+          </label>
+          <label for="signup-email">Email address
+            <input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label for="signup-password">Create password
+            <input id="signup-password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required>
+          </label>
+          <label for="confirm-password">Confirm password
+            <input id="confirm-password" type="password" autocomplete="new-password" placeholder="Enter your password again" minlength="8" required>
+          </label>
+          <button class="submit-btn" type="submit">Create account <span>→</span></button>
+        </form>
+
+        <p class="demo-note"><strong>Demo account notice:</strong> Accounts are saved only in this browser on this device. This website is not yet connected to a secure school account service. Please do not use a password you use on another website.</p>
+        <div class="auth-footer">© <span id="auth-year">2026</span> Victorious Kids Model School · Committed to Excellence</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
