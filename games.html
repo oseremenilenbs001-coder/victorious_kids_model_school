@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3b0874">
+<meta name="description" content="Play fun learning games at Victorious Kids Model School. Puzzles, memory games, tic-tac-toe and chess practice.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<title>Kids Fun Zone | Victorious Kids Model School</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="games.css">
+</head>
+<body class="games-page">
+<header class="header"><a class="brand" href="index.html"><img class="logo-img" src="logo.svg" alt="VKMS school logo"><span>VICTORIOUS KIDS<small>MODEL SCHOOL</small></span></a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#programmes">Programmes</a><a href="games.html" class="navbtn">Kids Fun Zone</a><a href="index.html#contact">Contact</a></nav></header>
+<main>
+<section class="games-hero"><div class="sparkle s1">✦</div><div class="sparkle s2">★</div><span class="game-kicker">🎈 PLAY • LEARN • GROW</span><h1>Welcome to the <span>Kids Fun Zone!</span></h1><p>Choose a game, complete fun challenges and unlock new levels. Every little win is worth celebrating!</p><div class="progress-wrap"><div><strong id="level-label">Level 1</strong><span id="progress-label">0 of 4 stars earned</span></div><div class="progress-track"><div id="progress-fill"></div></div></div></section>
+<section class="game-area"><div class="game-intro"><div><span class="eyebrow">PICK YOUR ADVENTURE</span><h2>What shall we play today?</h2></div><div class="star-total">⭐ <b id="star-count">0</b> stars</div></div>
+<div class="game-grid">
+<article class="game-card memory-card"><div class="game-icon">🧠</div><span class="difficulty">LEVELS 1–3</span><h3>Memory Match</h3><p>Flip the cards and find all the matching pairs.</p><button class="play-btn" data-game="memory">Play memory game <span>→</span></button></article>
+<article class="game-card puzzle-card"><div class="game-icon">🧩</div><span class="difficulty">LEVELS 1–3</span><h3>Picture Puzzle</h3><p>Put the numbered tiles in the right order.</p><button class="play-btn" data-game="puzzle">Play puzzle <span>→</span></button></article>
+<article class="game-card tic-card"><div class="game-icon">⭕</div><span class="difficulty">LEVELS 1–3</span><h3>Tic-Tac-Toe</h3><p>Take turns and get three in a row to win.</p><button class="play-btn" data-game="tic">Play tic-tac-toe <span>→</span></button></article>
+<article class="game-card chess-card"><div class="game-icon">♟️</div><span class="difficulty">PRACTICE CORNER</span><h3>Chess Board</h3><p>Explore the chess pieces and practise moving them.</p><button class="play-btn" data-game="chess">Open chess board <span>→</span></button></article>
+</div>
+<section class="game-panel" id="game-panel" aria-live="polite"><div class="panel-empty"><span>🌈</span><h2>Your next adventure starts here!</h2><p>Choose one of the games above to begin.</p></div></section>
+<div class="kindness-note">🌟 <b>Remember:</b> Have fun, keep trying and cheer on your friends. Learning is an adventure!</div>
+</section>
+</main>
+<footer><a class="brand footbrand" href="index.html"><img class="logo-img" src="logo.svg" alt="VKMS school logo"><span>VICTORIOUS KIDS<small>MODEL SCHOOL</small></span></a><p>Committed to Excellence</p><small>© <span id="year"></span> Victorious Kids Model School. All rights reserved.</small></footer>
+<script src="script.js"></script><script src="games.js"></script></body></html>
